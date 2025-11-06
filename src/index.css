@@ -66,8 +66,8 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 } */
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
-
+/* @import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 * {
   margin: 0;
   padding: 0;
@@ -80,7 +80,7 @@ body {
   padding: 0;
   overflow-x: hidden;
   box-sizing: border-box;
-  font-family: 'sora', sans-serif;
+  font-family: "playfair";
  
 }
 

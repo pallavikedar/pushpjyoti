@@ -1,8 +1,8 @@
 /* Footer.module.css */
 
 .footer {
-  background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
-  color: #fff;
+  background: linear-gradient(135deg, #fff09d 0%, #af9b36 100%);
+  color:  #014833;
   padding: 4rem 4rem 2rem;
   position: relative;
   overflow: hidden;
@@ -34,7 +34,7 @@
 }
 
 .heading {
-  color: #fff;
+  color: #014e3e;
   margin-bottom: 1rem;
   font-size: 1.2rem;
   font-weight: 500;
@@ -66,7 +66,7 @@
 }
 
 .description {
-  color: #ccc;
+  color: #024e2d;
   font-size: 0.95rem;
   line-height: 1.6;
   text-align: justify;
@@ -74,11 +74,11 @@
 }
 
 .section:hover .description {
-  color: #ddd;
+  color: #014833;
 }
 
 .info {
-  color: #ccc;
+  color:  #014833;
   font-size: 0.95rem;
   line-height: 1.6;
   margin-bottom: 0.8rem;
@@ -86,11 +86,11 @@
 }
 
 .section:hover .info {
-  color: #ddd;
+  color: #014833;
 }
 
 .link {
-  color: #d4af37;
+  color:  #014833;
   text-decoration: none;
   transition: all 0.3s ease;
   position: relative;
@@ -122,7 +122,7 @@
   padding-top: 1.5rem;
   text-align: center;
   font-size: 0.9rem;
-  color: #aaa;
+  color:  #014833;
   position: relative;
 }
 

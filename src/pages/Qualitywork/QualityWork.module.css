@@ -9,10 +9,10 @@
   position: relative;
   font-size: 2.5rem;
   font-weight: 700;
-  background: linear-gradient(90deg, #013722, #1e3a34);
+      background: linear-gradient(90deg, #15505b, #0d6b7c);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
   letter-spacing: 1.5px;
   display: inline-block;
   padding-bottom: 12px;
@@ -136,7 +136,7 @@
 .details li {
   font-size: 0.95rem;
   color: #ffffff;
-  background-color: #01441c; /* subtle golden background */
+  background-color: #022d33; /* subtle golden background */
   padding: 6px 12px;
   border: 2px solid #c5a25f;
   margin: 6px 0;

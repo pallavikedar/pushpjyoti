@@ -53,12 +53,12 @@ const Footer = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
           >
-            Welcome to Saraswati Nagri, a well-renowned and trusted brand in Nagpur’s real estate industry.
+            Welcome to Van Anand, a well-renowned and trusted brand.
           </motion.p>
         </motion.div>
 
         {/* Contact Info */}
-        <motion.div className={styles.section} variants={itemVariants} whileHover={hoverVariants}>
+        {/* <motion.div className={styles.section} variants={itemVariants} whileHover={hoverVariants}>
           <motion.h3 
             className={styles.heading}
             whileHover={{ color: "#ffd700" }}
@@ -85,7 +85,7 @@ const Footer = () => {
             <strong>Email:</strong><br />
             <a href="mailto:info@saraswatinagri.com" className={styles.link}>info@saraswatinagri.com</a>
           </motion.p>
-        </motion.div>
+        </motion.div> */}
 
         {/* Address */}
         <motion.div className={styles.section} variants={itemVariants} whileHover={hoverVariants}>
@@ -103,7 +103,7 @@ const Footer = () => {
             transition={{ delay: 0.6 }}
           >
             <strong>Visit Us Today:</strong><br />
-            302, Sai Shraddha Appt., Behind White House Bungalow, Utkarsh Society, Dabha-Wadi Road, Nagpur
+            su no 318/1 mouza shegoan bhu tah warora dist chandrapur
           </motion.p>
         </motion.div>
 
@@ -148,7 +148,7 @@ const Footer = () => {
           whileHover={{ color: "#ffd700" }}
           transition={{ duration: 0.2 }}
         >
-          Copyright © 2025 | Saraswati Nagri | All Rights Reserved.
+          Copyright © 2025 |Van Anand| All Rights Reserved.
         </motion.p>
       </motion.div>
     </motion.footer>

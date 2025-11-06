@@ -94,7 +94,7 @@ const Contact = () => {
         transition={{ duration: 0.7, ease: "easeOut", delay: 0.3 }}
       >
         <motion.iframe
-          src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3720.637619819438!2d79.01232299999995!3d21.166815000000085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sSai%20Shraddha%20Apt.%2C%20Behind%20White%20House%20Bungalow%2C%20Utkarsh%20Society%2C%20Dabha-Wadi%20Road%2C%20Nagpur!5e0!3m2!1sen!2sus!4v1749541710264!5m2!1sen!2sus"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d477768.9659848508!2d78.70152600078843!3d20.687064067788924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd316327f18af8b%3A0xa9dc35f0b433aa9c!2sWarora%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1762412624369!5m2!1sen!2sin"
           width="100%"
           height="450"
           style={{ border: 0 }}
@@ -118,8 +118,8 @@ const Contact = () => {
         viewport={{ once: true, margin: "-100px" }}
         variants={containerVariants}
       >
-        <motion.div className={styles.infoBox} variants={itemVariants} whileHover={hoverVariants}>
-          <motion.div className={styles.iconContainer} whileHover={{ rotate: 180, transition: { duration: 0.3 } }}>
+        {/* <motion.div className={styles.infoBox} variants={itemVariants} whileHover={hoverVariants}> */}
+          {/* <motion.div className={styles.iconContainer} whileHover={{ rotate: 180, transition: { duration: 0.3 } }}>
             <MdOutlineContactPhone className={styles.icon} />
           </motion.div>
           <motion.h3 variants={fadeInUpVariants}>Phone Numbers</motion.h3>
@@ -133,19 +133,19 @@ const Contact = () => {
               📞 7888028866
             </a>
           </motion.p>
-        </motion.div>
+        </motion.div> */}
 
         <motion.div className={styles.infoBox} variants={itemVariants} whileHover={hoverVariants}>
           <motion.div className={styles.iconContainer} whileHover={{ rotate: 180, transition: { duration: 0.3 } }}>
             <MdOutlineLocationOn className={styles.icon} />
           </motion.div>
           <motion.h3 variants={fadeInUpVariants}>Office Address</motion.h3>
-          <motion.p variants={fadeInUpVariants}>302, Sai Shraddha Appt.,</motion.p>
-          <motion.p variants={fadeInUpVariants}>Behind White House Bungalow, Utkarsh Society,</motion.p>
-          <motion.p variants={fadeInUpVariants}>Dabha-Wadi Road, Nagpur</motion.p>
+          <motion.p variants={fadeInUpVariants}>su no 318/1 mouza shegoan bhu,  </motion.p>
+          <motion.p variants={fadeInUpVariants}>tah warora,</motion.p>
+          <motion.p variants={fadeInUpVariants}>dist chandrapur</motion.p>
         </motion.div>
 
-        <motion.div className={styles.infoBox} variants={itemVariants} whileHover={hoverVariants}>
+        {/* <motion.div className={styles.infoBox} variants={itemVariants} whileHover={hoverVariants}>
           <motion.div className={styles.iconContainer} whileHover={{ rotate: 180, transition: { duration: 0.3 } }}>
             <MdOutlineEmail className={styles.icon} />
           </motion.div>
@@ -153,7 +153,7 @@ const Contact = () => {
           <motion.p variants={fadeInUpVariants}>
             <a href="mailto:info@saraswatinagri.com" className={styles.emailLink}>📧 info@saraswatinagri.com</a>
           </motion.p>
-        </motion.div>
+        </motion.div> */}
 
         <motion.div className={styles.infoBox} variants={itemVariants} whileHover={hoverVariants}>
           <motion.div className={styles.iconContainer} whileHover={{ rotate: 180, transition: { duration: 0.3 } }}>

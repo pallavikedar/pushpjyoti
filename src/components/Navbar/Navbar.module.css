@@ -4,11 +4,11 @@
   width: 100%;
   z-index: 1000;
   /* background: rgba(0, 0, 0, 0.35); semi-transparent */
-  backdrop-filter: blur(8px);
+  /* backdrop-filter: blur(8px); */
   padding: 1rem 2rem;
 }
 .scrolled {
-  background: rgba(123, 123, 123, 0.433); /* background on scroll */
+  background: rgba(181, 180, 180, 0.274); /* background on scroll */
 }
 
 .container {
@@ -18,7 +18,13 @@
   max-width: 1300px;
   margin: auto;
 }
-.logo img { width: 220px; height: auto; cursor: pointer; }
+/* .logo{
+  background-color: rgba(255, 255, 255, 0.477);
+  width: 150px;
+  height: auto;
+  border-radius: 200px;
+} */
+.logo img { width: 120px; height: auto; cursor: pointer; }
 .menuButton {
   display: none;
   background: none;
